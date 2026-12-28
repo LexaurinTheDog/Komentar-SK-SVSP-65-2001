@@ -36,6 +36,11 @@ Písmeno c) určuje správcu a zároveň upravuje prechod tejto funkcie. Pôvodn
 
 Príklad: Okresný súd uloží odsúdenému povinnosť nahradiť trovy trestného konania. Kým odsúdený platí v lehote, správcom je okresný súd; ak nezaplatí a súd zašle výkaz, správcom sa dňom jeho doručenia stáva justičná pokladnica.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Co/1/2019](https://www.nsud.sk/data/att/f37/638391.6b158d.pdf) — 10. 12. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Co-1-2019.md)
+  > „V danom prípade je predmetom konania (exekúcie) vymáhanie súdnej pohľadávky z rozhodovacej činnosti a inej činnosti súdov v zmysle § 2 písm. a) zákona č. 65/2001 Z. z. o správe a vymáhaní súdnych pohľadávok v znení neskorších zmien a doplnení (ďalej tiež len „zákon č. 65/2001 Z. z.“), keďže ide o vymáhanie pohľadávky na náhradu trov konania štátu“
+
 ### § 3 — Oprávnenia a povinnosti správcu
 
 **Znenie predpisu:**
@@ -212,6 +217,11 @@ Z ustanovenia vyplýva, že pre vymáhanie súdnych pohľadávok sa nepoužijú 
 
 Spojenie funkcie oprávneného a rozhodujúceho orgánu je pre zákon charakteristické a treba ho zohľadňovať pri posudzovaní procesných práv povinného.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7Co/1/2021](https://www.nsud.sk/data/att/786/501441.7f9b7d.pdf) — 30. 6. 2021, uznesenie · [karta rozhodnutia](judikatura/NS-SR-7Co-1-2021.md)
+  > „Krajský súd v Bratislave (ako právnická osoba, nech aj v prípadoch súdov vo všeobecnosti bez výslovne priznaného takéhoto statusu), reprezentovaný Justičnou pokladnicou ako jeho výkonným orgánom na vymáhanie súdnych pohľadávok s pôsobnosťou pre celé územie Slovenskej republiky, teda len organizačnou zložkou súdu bez vlastnej právnej subjektivity (§ 4 ods. 3 zákona č. 65/2001 Z. z.) bol súdom prvej inštancie vecne a miestne príslušným na konanie v tejto veci (navzdory diskutabilnému zneniu § 7 ods. 1 zákona č. 65/2001 Z. z., nie celkom súladnému s už spomínaným § 4 ods. 3 rovnakého zákona, ktoré by pri jeho izolovanej interpretácii mohlo navodzovať i dojem samostatného oprávnenia Justičnej pokladnice konať a vystupovať v konaniach pred súdmi).“
+
 ### § 7a — Účastníci konania
 
 **Znenie predpisu:**
@@ -333,6 +343,11 @@ Odsek 1 obsahuje päť dôvodov zastavenia. Písmeno a) chráni povinného pred 
 Odsek 2 upravuje čiastočné zastavenie — ak sa dôvod týka len časti výkonu alebo ak bol výkon nariadený v širšom rozsahu, než stačí na uspokojenie justičnej pokladnice. Toto pravidlo je dôležité najmä pri kombinácii viacerých spôsobov výkonu podľa § 10 ods. 4.
 
 Odsek 3 umožňuje odklad výkonu, ak sú tu dôvody osobitného zreteľa. Ide o dočasné neuskutočňovanie výkonu bez jeho zániku, napríklad pre prechodné nepriaznivé zdravotné alebo sociálne pomery povinného. Odklad treba odlišovať od dohody o odklade platenia podľa § 4 ods. 11, ktorá je zmluvným nástrojom správy pohľadávky. Následky odkladu pri zrážkach zo mzdy upravuje § 13n ods. 2.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Urtos/1/2018](https://www.nsud.sk/data/att/e80/685482.b84beb.pdf) — 15. 2. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Urtos-1-2018.md)
+  > „Nejde teda len o vydanie opatrenia, ktorým súd organizačno-technicky upraví spôsob výkonu rozhodnutia tak, že ho vlastne nevykoná (§ 10 ods. 19 Tr. por.). Takéto opatrenie by ani nebolo spôsobilé privodiť zastavenie konania, keďže v prípade uloženého peňažného trestu ide podľa § 13 ods. 6 zákona č. 183/2011 Z. z. o súdnu pohľadávku a jej správcom je Justičná pokladnica, ktorá nútený výkon rozhodnutia môže zastaviť len zo zákonných dôvodov (v tomto smere viď § 10a ods. 1 písm. b) zákona č. 65/2001 Z. z. o správe a vymáhaní súdnych pohľadávok v znení neskorších predpisov).“
 
 ### § 11 — Platobné miesto
 
