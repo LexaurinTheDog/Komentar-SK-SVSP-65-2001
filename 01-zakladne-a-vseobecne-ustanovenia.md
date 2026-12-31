@@ -346,7 +346,7 @@ Odsek 3 umožňuje odklad výkonu, ak sú tu dôvody osobitného zreteľa. Ide o
 
 **Judikatúra (z miestnych zdrojov):**
 
-- *NS SR* [5Urtos/1/2018](https://www.nsud.sk/data/att/e80/685482.b84beb.pdf) — 15. 2. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Urtos-1-2018.md)
+- *NS SR* [5Urtos/1/2018](https://www.nsud.sk/data/att/e80/685482.b84beb.pdf) — 15. 2. 2018, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Urtos-1-2018.md)
   > „Nejde teda len o vydanie opatrenia, ktorým súd organizačno-technicky upraví spôsob výkonu rozhodnutia tak, že ho vlastne nevykoná (§ 10 ods. 19 Tr. por.). Takéto opatrenie by ani nebolo spôsobilé privodiť zastavenie konania, keďže v prípade uloženého peňažného trestu ide podľa § 13 ods. 6 zákona č. 183/2011 Z. z. o súdnu pohľadávku a jej správcom je Justičná pokladnica, ktorá nútený výkon rozhodnutia môže zastaviť len zo zákonných dôvodov (v tomto smere viď § 10a ods. 1 písm. b) zákona č. 65/2001 Z. z. o správe a vymáhaní súdnych pohľadávok v znení neskorších predpisov).“
 
 ### § 11 — Platobné miesto

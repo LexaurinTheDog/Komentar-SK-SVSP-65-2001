@@ -6,7 +6,7 @@
 | Spisová značka | 5Urtos/1/2018 |
 | ECLI | ECLI:SK:NSSR:2018:4015898557.1 |
 | Dátum rozhodnutia | 15. 2. 2018 |
-| Forma | rozsudok |
+| Forma | uznesenie |
 | Plný text | [nsud.sk](https://www.nsud.sk/data/att/e80/685482.b84beb.pdf) |
 | Znenie predpisu ku dňu rozhodnutia | [Slov-Lex](https://static.slov-lex.sk/static/SK/ZZ/2001/65/20160701.html#paragraf-10a) |
 
